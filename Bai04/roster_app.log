@@ -1,0 +1,51 @@
+2026-06-10 19:27:09,616 - INFO - User Escape Succesful ;-;
+2026-06-10 19:27:15,699 - INFO - Coach viewed the team roster
+2026-06-10 19:27:20,007 - WARNING - Failed to sign player - Duplicate player ID P03
+2026-06-10 19:27:29,159 - INFO - Signed new player DEMON with salary 500000
+2026-06-10 19:27:30,807 - INFO - Coach viewed the team roster
+2026-06-10 19:46:24,511 - INFO - User Escape Succesful ;-;
+2026-06-10 19:46:28,070 - INFO - Coach viewed the team roster
+2026-06-10 19:46:32,497 - WARNING - Failed to update player - Player ID P04 not found
+2026-06-10 19:46:44,301 - ERROR - Failed to sign player - Invalid salary input
+2026-06-10 19:46:45,722 - ERROR - Failed to sign player - Invalid salary input
+2026-06-10 19:46:46,783 - ERROR - Negative salary input detected: -1
+2026-06-10 19:46:52,584 - INFO - Updated player P01 salary from 6000.0 to 36
+2026-06-10 19:46:52,585 - INFO - Match P03 score updated successfully
+2026-06-10 19:46:53,536 - INFO - Coach viewed the team roster
+2026-06-10 19:47:03,282 - INFO - Updated player P01 salary from Active to Benched
+2026-06-10 19:47:03,282 - INFO - Match P02 score updated successfully
+2026-06-10 19:47:04,820 - INFO - Coach viewed the team roster
+2026-06-10 19:47:18,487 - INFO - User Escape Succesful ;-;
+2026-06-10 19:55:10,448 - INFO - Coach viewed the team roster
+2026-06-10 19:55:12,034 - INFO - Generated monthly payroll report. Total: 14500.0.
+2026-06-10 20:04:58,103 - INFO - User Escape Succesful ;-;
+2026-06-10 20:05:01,272 - INFO - Coach viewed the team roster
+2026-06-10 20:05:01,786 - INFO - Generated monthly payroll report. Total: 11,500.0.
+2026-06-10 20:05:22,456 - INFO - User Escape Succesful ;-;
+2026-06-10 20:05:23,706 - INFO - Coach viewed the team roster
+2026-06-10 20:05:24,969 - INFO - Generated monthly payroll report. Total: 11,500.0.
+2026-06-10 20:05:52,319 - INFO - User Escape Succesful ;-;
+2026-06-10 20:05:53,756 - INFO - Coach viewed the team roster
+2026-06-10 20:05:54,511 - INFO - Generated monthly payroll report. Total: 11,500.0.
+2026-06-10 20:06:52,575 - INFO - User Escape Succesful ;-;
+2026-06-10 20:06:55,093 - ERROR - Missing key while generating payroll report: 'salary'
+2026-06-10 20:06:55,094 - INFO - Generated monthly payroll report. Total: 8,000.0.
+2026-06-10 20:07:51,279 - INFO - User Escape Succesful ;-;
+2026-06-10 20:45:38,768 - INFO - Coach viewed the team roster
+2026-06-10 20:45:54,857 - INFO - Signed new player <built-in method title of str object at 0x000001E5727BAEC0> with salary 36000
+2026-06-10 20:46:38,417 - INFO - Coach viewed the team roster
+2026-06-10 20:46:41,777 - WARNING - Failed to sign player - Duplicate player ID P03
+2026-06-10 20:46:53,097 - INFO - Signed new player <built-in method title of str object at 0x000002703572AEC0> with salary 36
+2026-06-10 20:51:53,121 - INFO - Coach viewed the team roster
+2026-06-10 20:52:12,281 - INFO - Signed new player <built-in method title of str object at 0x000002068B66AB80> with salary 20000
+2026-06-10 20:56:25,898 - INFO - Coach viewed the team roster
+2026-06-10 20:56:43,711 - INFO - Signed new player <built-in method title of str object at 0x0000012862660540> with salary 200000
+2026-06-10 20:56:44,419 - INFO - Coach viewed the team roster
+2026-06-10 20:57:16,673 - INFO - User Escape Succesful ;-;
+2026-06-10 20:57:18,554 - INFO - Coach viewed the team roster
+2026-06-10 20:57:25,434 - INFO - Signed new player <built-in method title of str object at 0x000001F8F0097DB0> with salary 2000000
+2026-06-10 20:59:06,016 - INFO - Coach viewed the team roster
+2026-06-10 21:02:39,538 - INFO - User Escape Succesful ;-;
+2026-06-10 21:02:42,920 - INFO - Coach viewed the team roster
+2026-06-10 21:02:47,847 - INFO - Signed new player Demon with salary 2000
+2026-06-10 21:02:48,298 - INFO - Coach viewed the team roster
